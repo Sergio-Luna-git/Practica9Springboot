@@ -5,6 +5,8 @@ import jakarta.persistence.*;
 import lombok.Data;
 
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
 @Data
 @Entity
@@ -34,4 +36,11 @@ public class Partida {
             name = "personaje_id",
             foreignKey = @ForeignKey( name = "FK_PART_PERS"))
     private Personaje personaje;
+
+    @OneToMany(
+            mappedBy = "partida",
+            cascade = CascadeType.PERSIST,
+            fetch = FetchType.LAZY)
+    private List<ObjetoRecogido> objetos = new ArrayList<>();
+
 }

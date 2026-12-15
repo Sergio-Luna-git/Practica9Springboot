@@ -8,6 +8,9 @@ import lombok.extern.apachecommons.CommonsLog;
 import org.hibernate.annotations.ConcreteProxy;
 import org.hibernate.annotations.OnDelete;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Data
 @Entity
 @Table( name = "objeto")
@@ -30,5 +33,11 @@ public class Objeto {
 
     @Column( nullable = true )
     private String descripcion;
+
+    @OneToMany(
+            mappedBy = "objeto",
+            cascade = CascadeType.PERSIST,
+            fetch = FetchType.LAZY)
+    private List<ObjetoRecogido> partidas = new ArrayList<>();
 
 }
