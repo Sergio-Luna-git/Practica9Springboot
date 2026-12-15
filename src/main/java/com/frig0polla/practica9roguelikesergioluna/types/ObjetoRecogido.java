@@ -14,7 +14,7 @@ class ClaveCompuesta{
 
 @Data
 @Entity
-@Table()
+@Table(name = "objeto_recogido")
 public class ObjetoRecogido {
 
     @EmbeddedId

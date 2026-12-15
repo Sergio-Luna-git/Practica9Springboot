@@ -22,9 +22,11 @@ public class Objeto {
     @Column( nullable = false)
     private String nombre;
 
+    @Enumerated( EnumType.STRING)
     @Column( nullable = false)
     private Tipo tipo;
 
+    @Enumerated( EnumType.STRING)
     @Column( nullable = false )
     private Rareza rareza;
 
