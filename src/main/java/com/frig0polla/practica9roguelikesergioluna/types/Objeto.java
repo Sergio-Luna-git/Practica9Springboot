@@ -1,0 +1,34 @@
+package com.frig0polla.practica9roguelikesergioluna.types;
+
+import com.frig0polla.practica9roguelikesergioluna.enums.Rareza;
+import com.frig0polla.practica9roguelikesergioluna.enums.Tipo;
+import jakarta.persistence.*;
+import lombok.Data;
+import lombok.extern.apachecommons.CommonsLog;
+import org.hibernate.annotations.ConcreteProxy;
+import org.hibernate.annotations.OnDelete;
+
+@Data
+@Entity
+@Table( name = "objeto")
+public class Objeto {
+    @Id
+    @GeneratedValue( strategy = GenerationType.IDENTITY)
+    private Integer id;
+
+    @Column( nullable = false)
+    private String nombre;
+
+    @Column( nullable = false)
+    private Tipo tipo;
+
+    @Column( nullable = false )
+    private Rareza rareza;
+
+    @Column( nullable = false )
+    private Integer calidad;
+
+    @Column( nullable = true )
+    private String descripcion;
+
+}
