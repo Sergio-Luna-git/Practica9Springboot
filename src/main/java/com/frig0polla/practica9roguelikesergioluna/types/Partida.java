@@ -26,7 +26,7 @@ public class Partida {
     private Integer pisoAlcanzado;
 
     @Column(nullable = false)
-    private Integer finalizada;
+    private Boolean finalizada;
 
     @Column(name = "duracion_segundos", nullable = true)
     private Integer duracionSegundos;

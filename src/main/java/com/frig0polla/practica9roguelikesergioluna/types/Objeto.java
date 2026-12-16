@@ -4,6 +4,7 @@ import com.frig0polla.practica9roguelikesergioluna.enums.Rareza;
 import com.frig0polla.practica9roguelikesergioluna.enums.Tipo;
 import jakarta.persistence.*;
 import lombok.Data;
+import lombok.ToString;
 import lombok.extern.apachecommons.CommonsLog;
 import org.hibernate.annotations.ConcreteProxy;
 import org.hibernate.annotations.OnDelete;
